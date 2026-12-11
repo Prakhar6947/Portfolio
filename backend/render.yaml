@@ -1,0 +1,32 @@
+# Standalone Render Blueprint for Backend only (when Frontend is on Vercel)
+services:
+  - type: web
+    name: prakhar-portfolio-api
+    runtime: python
+    plan: free
+    buildCommand: pip install -r requirements.txt
+    startCommand: uvicorn server:app --host 0.0.0.0 --port $PORT
+    healthCheckPath: /api/health
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.12.4
+      - key: GEMINI_API_KEY
+        sync: false
+      - key: GEMINI_MODEL
+        value: gemini-3.5-flash-lite
+      - key: ADMIN_API_KEY
+        generateValue: true
+      - key: CORS_ORIGINS
+        value: "*"
+      - key: NOTIFY_EMAIL
+        value: prakhargupta6947@gmail.com
+      - key: GITHUB_USER
+        value: Prakhar6947
+      - key: LEETCODE_USER
+        value: 80_Prakhar_Gupta_81
+      - key: CODEFORCES_USER
+        value: Prakhar_Gupta_8081
+      - key: GFG_USER
+        value: prakhargubdk2
+      - key: DB_PATH
+        value: /tmp/portfolio.db
