@@ -58,7 +58,7 @@ export function ResumeModal({ open, onClose }: Props) {
             Prakhar Gupta
           </h2>
           <div className="mono" style={{ fontSize: "0.72rem", color: "#555", marginTop: "0.4rem" }}>
-            +91 8305930456 · prakhargupta6947@gmail.com · github.com/Prakhar6947 · IIT Mandi (B.Tech ME &apos;28)
+            prakhargupta6947@gmail.com · github.com/Prakhar6947 · IIT Mandi (B.Tech ME &apos;28)
           </div>
         </div>
 

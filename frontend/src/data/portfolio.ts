@@ -225,7 +225,7 @@ export const PROJECTS: ProjectItem[] = [
     subtitle: "Brain-Signal to Video Reconstruction (IIT Mandi CS671)",
     cat: "ml",
     live: null,
-    github: "https://github.com/Prakhar6947/Egg2Video",
+    github: "https://github.com/Prakhar6947/EEG2Video",
     kuroNote:
       "Reconstructing 3 FPS video straight from 62-channel EEG brainwaves with 0.70 SSIM — pure neuroscience meets diffusion!",
     summary:

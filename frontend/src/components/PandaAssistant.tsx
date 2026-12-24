@@ -463,7 +463,7 @@ export function PandaAssistant({
     }
   };
 
-  const handleDispatchExternal = (channel: "email" | "whatsapp" | "copy") => {
+  const handleDispatchExternal = (channel: "email" | "copy") => {
     const name = msgName.trim() || "Visitor";
     const org = msgOrg.trim();
     const body = msgBody.trim() || `Hi Prakhar, reaching out regarding ${msgIntent}!`;
@@ -480,12 +480,6 @@ export function PandaAssistant({
         "_blank"
       );
       onToast("OPENING EMAIL CLIENT");
-    } else if (channel === "whatsapp") {
-      window.open(
-        `https://wa.me/918305930456?text=${encodeURIComponent(full)}`,
-        "_blank"
-      );
-      onToast("OPENING WHATSAPP DISPATCH");
     } else {
       onCopy(full, "MESSAGE COPIED & LOGGED ✓");
     }
@@ -1113,24 +1107,14 @@ export function PandaAssistant({
                 ? "Sending to FastAPI Inbox..."
                 : "🚀 Send Direct to Prakhar (Instant API)"}
             </button>
-            <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: "0.5rem" }}>
-              <button
-                type="button"
-                className="glass-btn"
-                onClick={() => handleDispatchExternal("email")}
-                style={{ padding: "0.55rem" }}
-              >
-                Send via Email
-              </button>
-              <button
-                type="button"
-                className="glass-btn"
-                onClick={() => handleDispatchExternal("whatsapp")}
-                style={{ padding: "0.55rem" }}
-              >
-                Send via WhatsApp
-              </button>
-            </div>
+            <button
+              type="button"
+              className="glass-btn"
+              onClick={() => handleDispatchExternal("email")}
+              style={{ width: "100%", padding: "0.55rem" }}
+            >
+              Send via Email
+            </button>
             <button
               type="button"
               className="glass-btn"

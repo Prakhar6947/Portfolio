@@ -11,7 +11,6 @@ PORTFOLIO_DATA: Dict[str, Any] = {
         "headline": "Systems, Agentic AI & Full-Stack Engineering",
         "eyebrow": "SUMMER 2027 INTERNSHIPS · JAPAN TECH CAREER · IIT MANDI '28",
         "email": "prakhargupta6947@gmail.com",
-        "phone": "+91 8305930456",
         "location": "Mandi, IN ↔ Tokyo, JP",
         "education": {
             "institution": "Indian Institute of Technology (IIT) Mandi",
@@ -80,7 +79,7 @@ PORTFOLIO_DATA: Dict[str, Any] = {
             "subtitle": "Brain-Signal to Video Reconstruction (IIT Mandi CS671)",
             "cat": "ml",
             "live": None,
-            "github": "https://github.com/Prakhar6947/Egg2Video",
+            "github": "https://github.com/Prakhar6947/EEG2Video",
         },
         {
             "id": "medbrief",

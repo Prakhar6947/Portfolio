@@ -45,22 +45,6 @@ export function ContactSection({ onCopy, onOpenCompose, onOpenResume }: Props) {
             </div>
           </div>
 
-          <div
-            style={{
-              cursor: "pointer",
-              paddingBottom: "0.85rem",
-              borderBottom: "1px solid var(--glass-border)",
-            }}
-            onClick={() => onCopy("+91 8305930456", "PHONE NUMBER COPIED")}
-          >
-            <div className="mono" style={{ fontSize: "0.67rem", color: "var(--gold)" }}>
-              PHONE / WHATSAPP · CLICK TO COPY
-            </div>
-            <div className="serif" style={{ fontSize: "1.75rem", marginTop: "0.2rem" }}>
-              +91 8305930456
-            </div>
-          </div>
-
           <div className="btn-row" style={{ marginTop: "0.2rem" }}>
             <button type="button" className="btn-primary" onClick={onOpenCompose}>
               ✉ Message Prakhar (AI-Assisted)
