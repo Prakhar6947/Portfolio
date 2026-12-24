@@ -11,3 +11,18 @@ backend/data/
 frontend/node_modules/
 frontend/.next/
 frontend/out/
+# Keep safe env templates tracked
+!backend/.env.example
+!frontend/.env.example
+
+# Editor, logs, keys, coverage & SQLite sidecars
+.vscode/
+.idea/
+Thumbs.db
+*.log
+*.pem
+*.key
+*.sqlite
+*.sqlite3
+.coverage
+htmlcov/
